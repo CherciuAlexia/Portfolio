@@ -1,4 +1,4 @@
-# Portofolio
+# Portfolio
 <p align="center">
   <a href="https://www.figma.com/design/JoFP1ODYn12XUFXwUIZXoA/Flows-Goodreads?node-id=0-1&t=2RvOLMhQ6FORSica-1">View Figma Design for the Goodreads app </a>
   <br>
