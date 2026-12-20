@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Act 01 · Meetings-analytics tool · Alexia-Andreea Cherciu</title>
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('locked');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/chapter.css">
+</head>
+<body class="green">
+<header class="bar">
+  <div class="wrap">
+    <a class="back" href="../#work">← Back to the bookshelf</a>
+    <nav aria-label="Sections">
+      <a href="#problem">Problem</a><a href="#process">Process</a><a href="#ai">AI</a><a href="#proof">Visuals</a><a href="#outcomes">Outcomes</a><a href="#reflection">Reflection</a>
+    </nav>
+    <a class="brand" href="../">Alexia<span>.</span></a>
+  </div>
+</header>
+
+<main>
+<section class="opener">
+  <div class="wrap">
+    <div>
+      <span class="act">Act 01</span>
+      <h1>Making meetings <em>findable</em> again.</h1>
+      <p class="lede">During my UX design internship with the 8x8 CEX Design Team, I redesigned the filtering system of an internal meetings-analytics tool. I took it from discovery to a validated fix, prototyped in Claude Code and tested with real users.</p>
+    </div>
+    <aside class="card" aria-label="Project facts">
+      <dl>
+        <dt>Role</dt><dd>UX Design Intern (past internship)</dd>
+        <dt>Team</dt><dd>8x8 CEX Design Team</dd>
+        <dt>When</dt><dd>July to November 2026</dd>
+        <dt>Methods</dt><dd>UX audit, 6 interviews, heuristic audit, survey, 2 rounds of usability testing</dd>
+        <dt>Tools</dt><dd>Claude, Claude Code, Figma / FigJam, Figma Make, PlaybookUX, VS Code</dd>
+      </dl>
+    </aside>
+  </div>
+  <div class="wrap" style="margin-top:56px">
+    <div class="stats">
+      <p class="note"><b>40% → 94%</b><span>Task success, usability testing Round 1 vs. Round 2</span></p>
+      <p class="note"><b>14 users</b><span>Usability testing participants across both rounds</span></p>
+      <p class="note"><b>6 interviews</b><span>6 teams, 3 familiarity tiers</span></p>
+      <p class="note"><b>3 iterations</b><span>Of a working prototype built with Claude Code</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="problem">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">i.</span><h2>Users couldn't get back to their own meetings.</h2>
+      <p>A tool nobody can get back into is a tool nobody keeps using.</p></div>
+    <div class="grid">
+      <div class="ix"><h3><small>1</small>Own the full loop</h3><p>Own the complete discovery-to-validation loop for the meetings-analytics tool.</p></div>
+      <div class="ix"><h3><small>2</small>Evidence-backed fixes</h3><p>Turn user pain points into fixes grounded in research and real product behavior.</p></div>
+      <div class="ix"><h3><small>3</small>No PRD to start from</h3><p>I built the product context from scratch, working with the engineer who built the tool and getting access to the repo and Figma files.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">ii.</span><h2>From scattered pain points to a validated fix.</h2>
+      <p>Research, synthesis, prototyping and testing, in that order, each step feeding the next.</p></div>
+    <div class="grid">
+      <div class="ix"><h3><small>01</small>Research</h3><ul><li>3 solo UX-audit sessions</li><li>6 interviews, 6 teams, 3 familiarity tiers</li><li>Affinity mapping and an AI-assisted insights report</li></ul></div>
+      <div class="ix"><h3><small>02</small>Synthesis</h3><ul><li>Two-pass Nielsen heuristic audit</li><li>4 high-severity issues, one root cause</li><li>4 problem statements, ranked by leverage</li><li>30+ response survey on filter usage</li></ul></div>
+      <div class="ix"><h3><small>03</small>Prototyping</h3><ul><li>A working prototype, built with Claude Code in VS Code</li><li>Full rebuild at higher fidelity after Round 1</li><li>Simplified default filter set chosen from survey and interview evidence</li></ul></div>
+      <div class="ix"><h3><small>04</small>Testing</h3><ul><li>Round 1: 5 participants, 4 tasks</li><li>Round 2: 5 external + 4 internal sessions</li><li>Widened the pool with in-house non-technical people</li></ul></div>
+    </div>
+    <div style="margin-top:36px" class="prose">
+      <p><b>What I owned myself:</b> the UX audit, the interview guide and all 6 interviews, the heuristic evaluation and problem-statement mapping, all 3 iterations of the working prototype, and both usability test cycles with their synthesis.</p>
+      <p><b>Where mentors guided me:</b> test validation and sign-off with the research team, and product context, repository and Figma access from engineering.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ai">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">iii.</span><h2>AI helped me with 3 things.</h2></div>
+    <div class="grid">
+      <div class="ix"><h3><small>Faster</small></h3><p>6 interview transcripts turned into first-pass insights with Claude and an AI research tool, then checked by hand.</p></div>
+      <div class="ix"><h3><small>Built</small></h3><p>I built a working prototype with Claude Code in VS Code, so participants tested something that behaved like the real tool.</p></div>
+      <div class="ix"><h3><small>Shared</small></h3><p>I turned my usability review into a reusable Claude skill, <code>ux-heuristics-review</code>, and shipped it to the CEX team.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="proof">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">iv.</span><h2>The evidence, taped in.</h2><p>Click any image to see it full size.</p></div>
+    <div class="shots">
+      <figure class="shot wide"><a href="../assets/meetings/affinity-map.jpg" target="_blank" rel="noopener"><img src="../assets/meetings/affinity-map.jpg" alt="FigJam board with interview notes clustered into affinity groups (notes blurred)" loading="lazy" width="1980" height="1360"></a>
+        <figcaption>Affinity mapping<small>Interview notes clustered into 6 themes in FigJam. Note text is blurred to keep it confidential.</small></figcaption></figure>
+      <figure class="shot"><a href="../assets/meetings/anchor-round-1.jpg" target="_blank" rel="noopener"><img src="../assets/meetings/anchor-round-1.jpg" alt="Working prototype, Round 1: meetings list with navigation and filter bar" loading="lazy" width="1600" height="909"></a>
+        <figcaption>Working prototype · Round 1<small>Navigation and filter bar, built with Claude Code in VS Code</small></figcaption></figure>
+      <figure class="shot"><a href="../assets/meetings/anchor-round-2.jpg" target="_blank" rel="noopener"><img src="../assets/meetings/anchor-round-2.jpg" alt="Working prototype, Round 2: All meetings view with search, filter chips and results list" loading="lazy" width="1600" height="907"></a>
+        <figcaption>Working prototype · Round 2<small>Refined after the first round of testing</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="outcomes">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">v.</span><h2>Findability was the problem, and Round 2 proved the fix works.</h2></div>
+    <div class="bars" role="list">
+      <div class="row dim" role="listitem"><span>Round 1<br><small>5 participants × 4 tasks = 20 attempts</small></span><span class="track"><span class="fill" style="--w:40%;display:block"></span></span><b>40%</b></div>
+      <div class="row" role="listitem"><span>Round 2<br><small>9 participants (5 external, 4 internal), 18 attempts</small></span><span class="track"><span class="fill" style="--w:94%;display:block"></span></span><b>94%</b></div>
+    </div>
+    <div class="grid" style="margin-top:40px">
+      <div class="ix"><h3><small>8 vs. 5</small></h3><p>In Round 1, participants reported 8 successes but only 5 were observed. A confidence gap, and a trust risk.</p></div>
+      <div class="ix"><h3><small>Value</small></h3><ul><li>Found the single root cause behind three major usability flags</li><li>Understood real needs through internal and external testing</li><li>Proposed a fix grounded in real product behavior</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reflection">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">vi.</span><h2>What got in the way, and what comes next.</h2></div>
+    <div class="grid">
+      <div class="ix"><h3><small>Hard</small></h3><ul><li>First real exposure to Claude Code and PlaybookUX, learned on the job</li><li>No PRD at the start</li><li>Version control using Git</li><li>A hosting blocker mid-Round 1, rebuilt in Figma Make the same day</li></ul></div>
+      <div class="ix"><h3><small>Next time</small></h3><ul><li>Use the tool fluency I gained sooner, and make more confident early calls</li><li>Bring more empathy into running the sessions</li><li>Run internal and external testing in parallel</li></ul></div>
+      <div class="ix"><h3><small>Mindset</small></h3><p>From university training (methodology first) to business outcome first.</p></div>
+    </div>
+    <blockquote class="pull" style="margin-top:44px">“What stood out most was how much I leaned on colleagues to grow faster.”</blockquote>
+  </div>
+</section>
+
+<section class="sec" id="resources">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">vii.</span><h2>Dig deeper.</h2><p>Research recordings, internal reports and working files stayed with the team and aren't shared here.</p></div>
+    <div class="links">
+      <a class="lk" href="https://sled-stamp-60847033.figma.site/" target="_blank" rel="noopener"><b>Working prototype · Round 1 ↗</b><span>Navigation and filter-bar prototype</span></a>
+      <a class="lk" href="https://spree-serve-76190730.figma.site/" target="_blank" rel="noopener"><b>Working prototype · Round 2 ↗</b><span>Refined prototype on the company design system</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="next">
+  <div class="wrap">
+    <a href="../ai-agent/" style="--n: var(--blue)"><small>Next chapter · Act 02</small><b>AI agent widget →</b></a>
+  </div>
+</section>
+</main>
+
+<div class="wrap"><footer class="foot"><span>© Alexia-Andreea Cherciu</span><a href="https://www.linkedin.com/in/alexia-andreea-c-827428310" target="_blank" rel="noopener">Let's talk ↗</a></footer></div>
+
+<script src="../assets/gate.js"></script>
+<script>window.Gate ? Gate.guard({ label: 'Act 01 · Meetings-analytics tool', color: '#2B885D' }) : document.documentElement.classList.remove('locked');</script>
+</body>
+</html>
