@@ -3,187 +3,442 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alexia-Andreea Cherciu · Product / UX Designer</title>
-<meta name="description" content="Portfolio of Alexia-Andreea Cherciu, product / UX designer fluent in agentic AI (Claude, Claude Code).">
+<title>Alexia-Andreea Cherciu · Product Designer for B2B</title>
+<meta name="claude:search" content="A playful personal design portfolio. A hand-drawn book hides a person underneath; scrolling flips the book to a back cover with a quote highlighted like iOS text selection, then four card bookmarks with tassels open password-protected case studies. Light off-white page with green, blue, orange and pink accents.">
+<meta name="description" content="Portfolio of Alexia-Andreea Cherciu, product designer for B2B: from discovery and AI-assisted prototyping to shipped UI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0E0F12;
-    --surface: #16181D;
-    --hairline: rgba(255,255,255,0.10);
-    --hairline-strong: rgba(255,255,255,0.18);
-    --fg: #F2F2EE;
-    --muted: #A2A4AD;
-    --lime: #C9DC50;
-    --blue: #4EA8DE;
-    --neutral: #B9BBC4;
-    --accent: var(--lime);
-    --radius: 16px;
-    --display: "Fraunces", Georgia, "Times New Roman", serif;
-    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --maxw: 1160px;
+    --bg: #FBFBFB;
+    --ink: #161616;
+    --muted: #5C5C5C;
+    --paper: #F6F3EC;
+    --green: #2B885D;
+    --blue: #A2BCF4;
+    --orange: #F58442;
+    --pink: #F5A1C3;
+    --ios: #0A7AFF;
+    --sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --hand: "EB Garamond", Garamond, Georgia, serif;
+    --mono: "Space Grotesk", system-ui, sans-serif;
   }
   *, *::before, *::after { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body {
-    margin: 0; background: var(--bg); color: var(--fg);
-    font-family: var(--sans); font-size: 16px; line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   a { color: inherit; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: #111; padding: 8px 14px; border-radius: 8px; z-index: 100; }
+  h1, h2, h3, p { margin: 0; }
+  :focus-visible { outline: 3px solid var(--ios); outline-offset: 3px; border-radius: 6px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 100; }
   .skip:focus { left: 8px; }
-  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
-  @media (min-width: 768px) { .wrap { padding: 0 40px; } }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-  .nav { position: sticky; top: 0; z-index: 50; background: rgba(14,15,18,0.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--hairline); }
-  .nav .wrap { display: flex; align-items: center; gap: 24px; height: 60px; }
-  .brand { font-family: var(--display); font-size: 18px; text-decoration: none; }
-  .brand span { color: var(--accent); }
-  .nav ul { list-style: none; margin: 0 0 0 auto; padding: 0; display: flex; gap: 4px; }
-  .nav a.link { display: block; padding: 6px 10px; border-radius: 999px; font-size: 13px; color: var(--muted); text-decoration: none; transition: color .2s; }
-  .nav a.link:hover { color: var(--fg); }
+  /* ---------- nav ---------- */
+  .nav { position: fixed; inset: 0 0 auto 0; z-index: 60; display: flex; align-items: center; gap: 16px; padding: 18px clamp(18px, 4vw, 44px); pointer-events: none; }
+  .nav > * { pointer-events: auto; }
+  .brand { font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -0.01em; }
+  .brand span { color: var(--orange); }
+  .nav ul { list-style: none; display: flex; gap: 6px; margin: 0 0 0 auto; padding: 0; }
+  .nav a.link { display: block; padding: 7px 14px; border-radius: 999px; font-size: 14px; font-weight: 500; text-decoration: none; background: rgba(251,251,251,.85); border: 1.5px solid var(--ink); backdrop-filter: blur(6px); transition: background .2s, transform .2s; }
+  .nav a.link:hover { background: var(--pink); transform: rotate(-2deg); }
 
-  h1, h2, h3 { font-family: var(--display); font-weight: 300; margin: 0; letter-spacing: -0.01em; }
-  p { margin: 0; }
-  .eyebrow { display: flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: .04em; color: var(--muted); margin: 0 0 18px; }
-  .eyebrow b { color: var(--accent); font-weight: 500; }
-  .eyebrow i { font-style: normal; color: var(--hairline-strong); }
+  /* ---------- story: book + flip ---------- */
+  .story { position: relative; height: 420vh; }
+  .sticky { position: sticky; top: 0; height: 100vh; height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; overflow: hidden; }
+  .stage { position: relative; width: min(94vw, 122vh); aspect-ratio: 4 / 3; container-type: inline-size; perspective: 1600px; }
+  .illo { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; will-change: opacity, transform; }
+  .illo .pages path { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+  .doodle { transform-box: fill-box; transform-origin: center; animation: bob 4s ease-in-out infinite; }
+  .doodle.d2 { animation-delay: -1.3s; } .doodle.d3 { animation-delay: -2.6s; }
+  @keyframes bob { 50% { transform: translateY(-8px) rotate(8deg); } }
+  .feet { transform-box: fill-box; transform-origin: 70% 30%; animation: wiggle 3.2s ease-in-out infinite; }
+  @keyframes wiggle { 0%, 80%, 100% { transform: rotate(0); } 86% { transform: rotate(-7deg); } 92% { transform: rotate(5deg); } }
 
-  .hero { padding: 110px 0 96px; }
-  .hero h1 { font-size: clamp(2.6rem, 7.4vw, 5.6rem); line-height: 0.98; letter-spacing: -0.02em; max-width: 16ch; }
-  .hero h1 em { font-style: italic; color: var(--accent); }
-  .lede { margin-top: 28px; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--muted); max-width: 60ch; }
-  .lede strong { color: var(--fg); font-weight: 500; }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
-  .chip { padding: 6px 12px; border: 1px solid var(--hairline-strong); border-radius: 999px; font-size: 13px; background: rgba(255,255,255,0.02); }
+  .intro { position: absolute; left: 0; top: 4%; max-width: 42%; }
+  .intro .who { font-family: var(--mono); font-size: max(11px, 1.15cqw); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .intro .hi { font-family: var(--hand); font-style: italic; font-size: max(22px, 3.4cqw); line-height: 1.05; margin-top: .4em; }
+  .intro .hi mark { background: none; color: var(--green); }
+  .hint { position: absolute; left: 50%; bottom: 2%; transform: translateX(-50%); font-family: var(--hand); font-style: italic; font-size: max(20px, 2.4cqw); display: flex; align-items: center; gap: .3em; white-space: nowrap; }
+  .hint svg { width: 1.1em; animation: nudge 1.6s ease-in-out infinite; }
+  @keyframes nudge { 50% { transform: translateY(5px); } }
 
-  section.block { padding: 96px 0 110px; border-top: 1px solid var(--hairline); }
-  @media (max-width: 640px) { section.block { padding: 64px 0 72px; } .hero { padding: 72px 0 64px; } }
-  h2 { font-size: clamp(1.9rem, 4.2vw, 3.1rem); line-height: 1.08; }
+  /* the cover is a real 3D object that sits on top of the illustration */
+  .book { position: absolute; left: 52.125%; top: 52.9%; width: 33.75%; height: 55%; transform-style: preserve-3d; transform: translate(-50%, -50%) rotate(-22deg); will-change: transform; }
+  .face { position: absolute; inset: 0; box-shadow: 0 calc(10px + 30px * var(--sh, 0)) calc(20px + 30px * var(--sh, 0)) rgba(0,0,0,calc(.1 + .12 * var(--sh, 0))); border-radius: 3% / 2.5%; backface-visibility: hidden; -webkit-backface-visibility: hidden; container-type: size; overflow: hidden; }
+  .front { background: #111; color: var(--pink); padding: 13% 10% 9%; display: flex; flex-direction: column; }
+  .front::before { content: ""; position: absolute; left: 0; right: 0; top: 5.5cqw; height: 1.6cqw; background: #fff; }
+  .front .author { font-family: var(--mono); font-size: 4.2cqw; letter-spacing: .12em; text-transform: uppercase; opacity: .9; }
+  .front h1 { font-weight: 500; font-size: 9.6cqw; line-height: 1.08; letter-spacing: -0.01em; margin-top: 7cqw; }
+  .front h1 .blank { color: #fff; border-bottom: .6cqw dashed var(--pink); }
+  .front h1 small { display: block; font-size: 6.6cqw; line-height: 1.22; margin-top: 5cqw; font-weight: 400; color: #F8C5DA; }
+  .front .vol { margin-top: auto; font-family: var(--mono); font-size: 3.6cqw; letter-spacing: .1em; display: flex; justify-content: space-between; color: #b9b9b9; }
 
-  .grid { display: grid; gap: 20px; margin-top: 44px; }
-  @media (min-width: 720px) and (max-width: 1023px) { .grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 1024px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  .back { transform: rotateY(180deg); background: var(--paper); border: 4px solid var(--ink); padding: 11% 9% 8%; display: flex; flex-direction: column; box-shadow: inset 0 0 0 7px var(--paper), inset 0 0 0 8.5px rgba(22,22,22,.2), 0 40px 50px rgba(0,0,0,.2); }
+  .menu { align-self: center; display: flex; background: #1c1c1e; color: #fff; border-radius: 3cqw; font-family: -apple-system, "SF Pro Text", var(--sans); font-size: 4.1cqw; box-shadow: 0 2cqw 5cqw rgba(0,0,0,.25); position: relative; opacity: 0; transform: translateY(3cqw) scale(.92); transition: opacity .3s, transform .35s cubic-bezier(.3,1.6,.5,1); }
+  .menu span { padding: 2.2cqw 3.2cqw; border-left: .3cqw solid #48484a; white-space: nowrap; }
+  .menu span:first-child { border-left: 0; }
+  .menu::after { content: ""; position: absolute; left: 50%; bottom: -2cqw; transform: translateX(-50%); border: 2.2cqw solid transparent; border-top-color: #1c1c1e; border-bottom: 0; }
+  .book.done .menu { opacity: 1; transform: none; }
+  .quote { margin: 0; font-family: var(--hand); font-style: italic; font-weight: 500; font-size: 15.5cqw; line-height: 1.12; margin-top: 7cqw; position: relative; }
+  .quote .ln { display: block; position: relative; width: fit-content; padding: 0 1.6cqw; }
+  .quote .ln:nth-child(2) { margin-left: 5cqw; }
+  .quote .ln:nth-child(3) { margin-left: 2cqw; }
+  .quote .ln::before { content: ""; position: absolute; inset: 8% 0 2% 0; background: rgba(162,188,244,.78); transform-origin: left; transform: scaleX(var(--k, 0)); z-index: -1; }
+  .quote .ln > b { font-weight: inherit; position: relative; }
+  .handle { position: absolute; width: .7cqw; background: var(--ios); opacity: var(--h, 0); transition: opacity .2s; }
+  .handle::after { content: ""; position: absolute; left: 50%; width: 4.4cqw; height: 4.4cqw; border-radius: 50%; background: var(--ios); transform: translateX(-50%); }
+  .handle.start { left: 1.6cqw; top: 8%; height: 1.04em; }
+  .handle.start::after { top: -3.6cqw; }
+  .handle.end { right: -0.6cqw; top: 8%; height: 1.04em; }
+  .handle.end::after { bottom: -3.6cqw; }
+  .cite { margin-top: 8cqw; font-size: 4.8cqw; font-weight: 500; }
+  .cite em { font-style: normal; color: var(--muted); font-weight: 400; display: block; font-size: 4cqw; margin-top: 1cqw; }
+  .barcode { margin-top: auto; align-self: flex-end; text-align: center; font-family: var(--mono); font-size: 2.8cqw; letter-spacing: .06em; }
+  .barcode i { display: block; width: 26cqw; height: 9cqw; margin-bottom: 1cqw; background: repeating-linear-gradient(90deg, var(--ink) 0 .5cqw, transparent .5cqw 1.1cqw, var(--ink) 1.1cqw 2.1cqw, transparent 2.1cqw 2.6cqw, var(--ink) 2.6cqw 2.9cqw, transparent 2.9cqw 3.8cqw); }
 
-  .project { --c: var(--neutral); position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 28px 24px 24px; overflow: hidden; transition: border-color .25s, transform .25s; }
-  .project::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--c); opacity: .85; }
-  .project:hover { border-color: var(--c); transform: translateY(-3px); }
-  .project.lime { --c: var(--lime); } .project.blue { --c: var(--blue); }
-  .project .num { font-family: var(--display); font-size: 1.5rem; color: var(--c); }
-  .project h3 { font-size: 1.45rem; font-weight: 400; line-height: 1.2; margin-top: 10px; }
-  .project .kind { font-size: 13px; color: var(--muted); margin-top: 6px; }
-  .project .desc { font-size: 14.5px; color: var(--muted); margin-top: 16px; flex: 1; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
-  .tag { padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 500; border: 1px solid var(--hairline-strong); color: var(--neutral); }
-  .cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--c); color: var(--c); font-size: 14px; font-weight: 500; text-decoration: none; align-self: flex-start; transition: background .2s, color .2s; }
-  .cta:hover { background: var(--c); color: #111; }
-  .cta .arr { transition: transform .2s; }
-  .cta:hover .arr { transform: translateX(3px); }
-  /* stretch the main link over the whole card */
-  .cta::after { content: ""; position: absolute; inset: 0; }
+  /* ---------- work: book with 4 bookmarks ---------- */
+  .work { position: relative; padding: 120px clamp(18px, 4vw, 44px) 140px; }
+  .work-head { max-width: 1200px; margin: 0 auto 56px; display: flex; flex-wrap: wrap; align-items: end; gap: 12px 28px; }
+  .work-head h2 { font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: .95; letter-spacing: -0.03em; font-weight: 700; }
+  .work-head h2 span { font-family: var(--hand); font-style: italic; font-weight: 700; color: var(--orange); letter-spacing: 0; }
+  .work-head p { max-width: 38ch; color: var(--muted); }
 
-  footer { padding: 28px 0 40px; border-top: 1px solid var(--hairline); color: var(--muted); font-size: 13.5px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-  footer a { color: var(--muted); }
+  .shelf { position: relative; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 46%) minmax(0, 1fr); align-items: start; }
+  .tome { position: relative; z-index: 1; min-height: 780px; margin-top: 10px; transform: rotate(-2.2deg); }
+  .tome::before, .tome::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--ink); border-radius: 6px 14px 14px 6px; background: #fff; }
+  .tome::before { transform: translate(14px, 12px) rotate(1.4deg); background: var(--paper); }
+  .tome::after { transform: translate(7px, 6px) rotate(.6deg); }
+  .page { position: relative; z-index: 2; height: 100%; min-height: 780px; border: 2px solid var(--ink); border-radius: 6px 14px 14px 6px; padding: 64px 24% 48px 64px; background:
+      linear-gradient(90deg, transparent 40px, rgba(245,132,66,.5) 40px 42px, transparent 42px),
+      repeating-linear-gradient(180deg, #fff 0 33px, rgba(162,188,244,.55) 33px 34px) 0 0 / 100% 34px, #fff; }
+  .clip { position: absolute; z-index: 3; top: -34px; left: 52%; width: 34px; transform: rotate(8deg); }
+  .page .kicker { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); line-height: 34px; }
+  .page h3 { font-family: var(--hand); font-style: italic; font-size: 58px; line-height: 68px; font-weight: 700; }
+  .page p.note { font-family: var(--hand); font-style: italic; font-size: 27px; line-height: 34px; margin-top: 0; }
+  .page p.note mark { background: linear-gradient(transparent 55%, rgba(245,161,195,.75) 55%); color: inherit; padding: 0 2px; }
+  .toc { list-style: none; padding: 0; margin: 34px 0 0; font-family: var(--mono); font-size: 14px; line-height: 34px; }
+  .toc li { display: flex; gap: 10px; }
+  .toc li::after { content: ""; flex: 1; order: 2; border-bottom: 2px dotted rgba(22,22,22,.35); margin-bottom: 11px; }
+  .toc li span:last-child { order: 3; }
+  .toc a { text-decoration: none; }
+  .toc a:hover { color: var(--green); }
+  .sticky-note { position: absolute; z-index: 3; left: 70px; bottom: -26px; width: 230px; padding: 18px 18px 22px; background: #FCE07A; font-family: var(--hand); font-style: italic; font-size: 24px; line-height: 1.1; transform: rotate(3deg); box-shadow: 0 10px 18px -10px rgba(0,0,0,.35); }
+  .sticky-note::before { content: ""; position: absolute; top: -12px; left: 50%; width: 80px; height: 24px; transform: translateX(-50%) rotate(-3deg); background: rgba(162,188,244,.7); }
 
-  .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; transition-delay: var(--d, 0ms); }
-  .js .reveal.in { opacity: 1; transform: none; }
+  .marks { position: relative; z-index: 1; list-style: none; margin: 56px 0 0 -150px; padding: 0; display: flex; flex-direction: column; gap: 26px; }
+  .marks li { --rot: -1.5deg; --x: 0px; transform: translateX(var(--x)) rotate(var(--rot)); transition: transform .9s cubic-bezier(.2,.9,.25,1.05), opacity .6s; transition-delay: var(--d, 0ms); }
+  .marks li:nth-child(1) { --rot: -1.6deg; --x: 0px; }
+  .marks li:nth-child(2) { --rot: 1.2deg; --x: 40px; --d: 120ms; }
+  .marks li:nth-child(3) { --rot: -.8deg; --x: 76px; --d: 240ms; }
+  .marks li:nth-child(4) { --rot: 1.8deg; --x: 24px; --d: 360ms; }
+  .js .marks li { opacity: 0; transform: translateX(-45%) rotate(0deg); }
+  .js .marks.in li { opacity: 1; transform: translateX(var(--x)) rotate(var(--rot)); }
+
+  /* a bookmark: card strip, swallowtail end, punched hole and tassel */
+  .bm { --c: var(--blue); --fg: var(--ink); --tuck: 150px; position: relative; display: block; min-height: 136px; padding: 20px 120px 20px calc(var(--tuck) + 28px); color: var(--fg); text-decoration: none; filter: drop-shadow(0 8px 10px rgba(0,0,0,.16)); transition: transform .4s cubic-bezier(.3,1.5,.5,1), filter .3s; }
+  .bm.green { --c: var(--green); --fg: #fff; } .bm.orange { --c: var(--orange); } .bm.pink { --c: var(--pink); }
+  .bm .paper { position: absolute; inset: 0; background:
+      radial-gradient(circle at 1px 1px, rgba(255,255,255,.22) 1.2px, transparent 1.6px) 0 0 / 12px 12px, var(--c);
+    clip-path: polygon(0 0, 100% 0, calc(100% - 44px) 50%, 100% 100%, 0 100%); }
+  .bm .paper::before { content: ""; position: absolute; left: 0; right: 0; top: 9px; bottom: 9px; border-top: 2px dashed currentColor; border-bottom: 2px dashed currentColor; opacity: .35; }
+  .bm .hole { position: absolute; right: 78px; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--bg); box-shadow: inset 0 2px 3px rgba(0,0,0,.35); }
+  .bm .tassel { position: absolute; right: 18px; top: 50%; width: 80px; height: 130px; overflow: visible; transform-origin: 60px 0; transition: transform .5s cubic-bezier(.3,1.6,.5,1); pointer-events: none; }
+  .bm .txt { position: relative; display: flex; flex-direction: column; gap: 4px; }
+  .bm .act { font-family: var(--hand); font-style: italic; font-weight: 700; font-size: 26px; line-height: 1; }
+  .bm h3 { font-size: clamp(1.4rem, 2.4vw, 1.95rem); line-height: 1.04; font-weight: 700; letter-spacing: -0.02em; }
+  .bm .q { font-size: 15px; line-height: 1.35; max-width: 42ch; }
+  .bm:hover, .bm:focus-visible { transform: translateX(30px); filter: drop-shadow(0 14px 16px rgba(0,0,0,.22)); }
+  .bm:hover .tassel { transform: rotate(14deg); }
+
+  /* ---------- footer ---------- */
+  .contact { padding: 40px clamp(18px, 4vw, 44px) 60px; }
+  .contact-inner { max-width: 1200px; margin: 0 auto; border-top: 2px solid var(--ink); padding-top: 48px; display: flex; flex-wrap: wrap; gap: 28px; align-items: end; justify-content: space-between; }
+  .contact h2 { font-size: clamp(2.2rem, 5.6vw, 4.2rem); line-height: .95; font-weight: 700; letter-spacing: -0.03em; }
+  .contact h2 span { font-family: var(--hand); font-style: italic; color: var(--green); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill { display: inline-flex; gap: 8px; align-items: center; padding: 12px 20px; border: 2px solid var(--ink); border-radius: 999px; text-decoration: none; font-weight: 500; transition: background .2s, transform .2s; }
+  .pill:nth-child(1):hover { background: var(--orange); } .pill:nth-child(2):hover { background: var(--blue); }
+  .pill:hover { transform: translateY(-3px) rotate(-2deg); }
+  .fine { max-width: 1200px; margin: 40px auto 0; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 900px) {
+    .shelf { grid-template-columns: 1fr; }
+    .tome { min-height: 0; transform: rotate(-1.2deg); margin: 0 10px 0 0; }
+    .page { min-height: 0; padding: 48px 26px 70px 56px; }
+    .toc li::after, .toc li span:last-child { display: none; }
+    .marks { margin: 64px 0 0; padding-left: 14px; }
+    .marks::before { content: ""; position: absolute; z-index: 2; left: 0; top: -14px; bottom: -14px; width: 30px; background: var(--ink); border-radius: 8px 3px 3px 8px; box-shadow: inset -5px 0 0 #3a3a3a; }
+    .bm { --tuck: 16px; }
+    .marks li:nth-child(n) { --x: 0px; }
+    .page h3 { font-size: 48px; }
+  }
+  @media (max-width: 640px) {
+    .stage { width: 136vw; }
+    .intro { left: 16%; top: 0; max-width: 64%; }
+    .bm { padding-right: 92px; }
+    .bm .hole { right: 58px; }
+    .bm .tassel { right: -2px; }
+    .bm:hover, .bm:focus-visible { transform: translateX(12px); }
+    .sticky-note { left: 40px; width: 200px; font-size: 21px; }
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .js .reveal { opacity: 1; transform: none; transition: none; }
-    .project, .project:hover { transform: none; transition: none; }
+    .doodle, .feet, .hint svg { animation: none; }
+    .marks li, .js .marks li { opacity: 1; transform: rotate(var(--rot)); transition: none; }
+    .bm, .bm .tassel, .menu { transition: none; }
+    .story { height: 240vh; }
   }
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#work">Skip to projects</a>
 
 <nav class="nav" aria-label="Main">
-  <div class="wrap">
-    <a class="brand" href="#top">Alexia<span>.</span></a>
-    <ul>
-      <li><a class="link" href="#work">Work</a></li>
-    </ul>
-  </div>
+  <a class="brand" href="#top">Alexia<span>.</span></a>
+  <ul>
+    <li><a class="link" href="#work">Work</a></li>
+    <li><a class="link" href="#contact">Say hi</a></li>
+  </ul>
 </nav>
 
-<main id="main">
-<header class="hero" id="top">
-  <div class="wrap">
-    <p class="eyebrow reveal"><b>Portfolio</b><i>/</i>Alexia-Andreea Cherciu</p>
-    <h1 class="reveal">Product / UX designer, fluent in <em>agentic AI</em>.</h1>
-    <p class="lede reveal" style="--d:120ms">I'm <strong>Alexia-Andreea Cherciu</strong>, a product and UX designer. I take problems from research to validated design, and I work with AI agents like <strong>Claude</strong> and <strong>Claude Code</strong> as part of my everyday design process.</p>
-    <div class="chips reveal" style="--d:200ms">
-      <span class="chip">Product design</span>
-      <span class="chip">UX research</span>
-      <span class="chip">Usability testing</span>
-      <span class="chip">Claude</span>
-      <span class="chip">Claude Code</span>
-    </div>
-  </div>
-</header>
+<main>
+<!-- ===== 1 + 2: the book, then it flips to its back cover ===== -->
+<section class="story" id="top" aria-label="Introduction">
+  <div class="sticky">
+    <div class="stage" id="stage">
 
-<section class="block" id="work">
-  <div class="wrap">
-    <p class="eyebrow reveal"><b>Selected work</b><i>/</i>3 projects</p>
-    <h2 class="reveal">Projects.</h2>
+      <div class="intro" id="intro">
+        <p class="who">Alexia-Andreea Cherciu · Portfolio, vol. 2027</p>
+        <p class="hi">Hi! I'm the one <mark>hiding under the book</mark>.</p>
+      </div>
 
-    <div class="grid">
-      <!-- Project 1: 8x8 internship case study -->
-      <article class="project lime reveal">
-        <span class="num">01</span>
-        <h3>UX design internship at 8x8</h3>
-        <p class="kind">Case study</p>
-        <p class="desc">A filtering redesign for a meetings-analytics tool, taken from discovery to a validated fix (task success from 40% to 94%), plus the end-customer experience of a conversational AI agent widget.</p>
-        <div class="tags"><span class="tag">UX research</span><span class="tag">Usability testing</span><span class="tag">Agentic AI</span></div>
-        <a class="cta" href="8x8-case-study/">Read the case study <span class="arr" aria-hidden="true">→</span></a>
-      </article>
+      <svg class="illo" id="illo" viewBox="0 0 800 600" aria-hidden="true">
+        <!-- ground shadow -->
+        <ellipse cx="380" cy="528" rx="350" ry="14" fill="#EDEDED"/>
+        <!-- legs (go under the pages) -->
+        <g stroke="#161616" stroke-width="22" stroke-linecap="round">
+          <line x1="214" y1="478" x2="320" y2="440"/>
+          <line x1="262" y1="494" x2="350" y2="462"/>
+        </g>
+        <!-- back cover edge + page block -->
+        <path d="M214,203 C150,262 84,380 36,470 L60,476 L337,521 L354,521 L230,215 Z" fill="#fff"/>
+        <path d="M214,203 C150,262 84,380 36,470" fill="none" stroke="#161616" stroke-width="12" stroke-linecap="round"/>
+        <g class="pages">
+          <path d="M216,206 C170,276 88,354 58,474"/>
+          <path d="M217,207 C178,279 118,364 89,479"/>
+          <path d="M219,208 C187,282 147,374 120,484"/>
+          <path d="M220,209 C195,285 176,384 151,489"/>
+          <path d="M222,210 C204,288 206,394 182,494"/>
+          <path d="M223,211 C212,291 236,404 213,499"/>
+          <path d="M224,212 C220,294 265,414 244,504"/>
+          <path d="M226,213 C229,297 294,424 275,509"/>
+          <path d="M227,214 C237,300 324,434 306,514"/>
+          <path d="M229,215 C246,303 354,444 337,519"/>
+        </g>
+        <!-- feet poking out -->
+        <g class="feet">
+          <g transform="translate(206,482) rotate(-22)">
+            <rect x="20" y="-11" width="12" height="22" fill="#F58442" stroke="#161616" stroke-width="4"/>
+            <path d="M0,-20 L22,-12 L22,12 L0,20 Z" fill="#fff" stroke="#161616" stroke-width="4" stroke-linejoin="round"/>
+            <ellipse cx="0" cy="0" rx="11" ry="20" fill="#fff" stroke="#161616" stroke-width="4"/>
+          </g>
+          <g transform="translate(254,498) rotate(-22)">
+            <rect x="20" y="-11" width="12" height="22" fill="#F58442" stroke="#161616" stroke-width="4"/>
+            <path d="M0,-20 L22,-12 L22,12 L0,20 Z" fill="#fff" stroke="#161616" stroke-width="4" stroke-linejoin="round"/>
+            <ellipse cx="0" cy="0" rx="11" ry="20" fill="#fff" stroke="#161616" stroke-width="4"/>
+          </g>
+        </g>
+        <!-- spine -->
+        <path d="M218,200 Q340,128 476,100" fill="none" stroke="#161616" stroke-width="30" stroke-linecap="round"/>
+        <!-- cover silhouette (sits under the 3D cover, keeps the outline crisp) -->
+        <polygon points="230,215 480,114 604,420 354,521" fill="#111"/>
+        <!-- doodles -->
+        <g class="doodle"><path d="M660,110 l8,20 21,2 -16,14 5,21 -18,-11 -18,11 5,-21 -16,-14 21,-2 z" fill="#F58442" stroke="#161616" stroke-width="3" stroke-linejoin="round"/></g>
+        <g class="doodle d2"><path d="M110,150 q12,-18 24,0 t24,0 t24,0" fill="none" stroke="#F5A1C3" stroke-width="7" stroke-linecap="round"/></g>
+        <g class="doodle d3"><path d="M700,300 v28 M686,314 h28 M690,304 l20,20 M710,304 l-20,20" stroke="#2B885D" stroke-width="5" stroke-linecap="round"/></g>
+        <g class="doodle d2"><circle cx="120" cy="300" r="13" fill="#A2BCF4" stroke="#161616" stroke-width="3"/></g>
+        <g class="doodle"><path d="M610,470 c10,-14 26,-14 36,0" fill="none" stroke="#161616" stroke-width="3" stroke-linecap="round"/><text x="652" y="462" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="24" fill="#161616">zzz… reading</text></g>
+      </svg>
 
-      <!-- Project 2: Goodreads redesign -->
-      <article class="project blue reveal" style="--d:100ms">
-        <span class="num">02</span>
-        <h3>Goodreads app redesign</h3>
-        <p class="kind">Bachelor thesis case study · Figma</p>
-        <p class="desc">A UX case study of the Goodreads mobile app, carried out as my bachelor thesis. The full redesign is available to explore in Figma.</p>
-        <div class="tags"><span class="tag">Bachelor thesis</span><span class="tag">Mobile</span><span class="tag">UX case study</span></div>
-        <!-- TODO: paste the Goodreads Figma link in place of #TODO-goodreads-figma-url -->
-        <a class="cta" href="https://www.figma.com/design/JoFP1ODYn12XUFXwUIZXoA/Flows-Goodreads?node-id=0-1&t=FDP1C8nDRLyE0wOs-1" target="_blank" rel="noopener">View Figma Design for the Goodreads app <span class="arr" aria-hidden="true">↗</span></a>
-      </article>
+      <div class="book" id="book">
+        <div class="face front">
+          <p class="author">Alexia-Andreea Cherciu</p>
+          <!-- EDIT ME: fill in the blank after "who" -->
+          <h1>Product Designer for B2B who <span class="blank">turns messy tools into clear flows</span><small>—from discovery &amp; AI-assisted prototyping to shipped UI</small></h1>
+          <p class="vol"><span>VOL. 2027</span><span>A PORTFOLIO</span></p>
+        </div>
+        <div class="face back" aria-hidden="false">
+          <div class="menu" aria-hidden="true"><span>Copy</span><span>Look Up</span><span>Translate</span><span>Share…</span></div>
+          <blockquote class="quote" id="quote">
+            <span class="ln"><b>“Research is</b><i class="handle start" aria-hidden="true"></i></span>
+            <span class="ln"><b>formalized</b></span>
+            <span class="ln"><b>curiosity.”</b><i class="handle end" aria-hidden="true"></i></span>
+          </blockquote>
+          <p class="cite">— Zora Neale Hurston<em>…and the reason I start every project with questions.</em></p>
+          <div class="barcode" aria-hidden="true"><i></i>ISBN ALX2027</div>
+        </div>
+      </div>
 
-      <!-- Project 3: Econera, Code for Romania -->
-      <article class="project reveal" style="--d:200ms">
-        <span class="num">03</span>
-        <h3>Econera, Code for Romania</h3>
-        <p class="kind">Mobile app for Viitor Plus · Code for Romania</p>
-        <p class="desc">A mobile app for Viitor Plus, a non-profit focused on environmental education and sustainable development. Econera keeps young people engaged after they leave the association's structured programs, bridging its workshops and community initiatives with ongoing support so students keep their eco-friendly habits in independent student life.</p>
-        <div class="tags"><span class="tag">Mobile</span><span class="tag">Non-profit</span><span class="tag">Sustainability</span></div>
-        <!-- TODO: paste the Econera Figma link in place of #TODO-econera-figma-url -->
-        <a class="cta" href="https://www.figma.com/design/L0bErimmuR5CmnONLe7bW5/Code-for-Romania-Econera?node-id=1-19845&t=IpIvUZlfggMRc0fP-1" target="_blank" rel="noopener">View Figma Design for Econera-Code for Romania <span class="arr" aria-hidden="true">↗</span></a>
-      </article>
+      <p class="hint" id="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>scroll to turn the book over</p>
     </div>
   </div>
 </section>
+
+<!-- ===== 3: projects as 4 bookmarks ===== -->
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="work-head">
+    <h2 id="work-title">Selected work, <span>in four acts</span></h2>
+    <p>Each bookmark marks a project. Pull one out to read the story behind it. The chapters are password-protected, so ask me for the password if you don’t have it.</p>
+  </div>
+
+  <div class="shelf">
+    <div class="tome" aria-hidden="false">
+      <svg class="clip" viewBox="0 0 34 90" fill="none" stroke="#8a8a8a" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M10 30 V12 a7 7 0 0 1 14 0 V70 a11 11 0 0 1 -22 0 V22"/></svg>
+      <div class="page">
+        <p class="kicker">Contents</p>
+        <h3>Things I've designed</h3>
+        <p class="note">I design for <mark>B2B products</mark> people use every day, starting from research and ending in UI that teams can build.</p>
+        <ol class="toc">
+          <li><a href="#act-1">Act 01 · Meetings-analytics tool</a><span>p. 01</span></li>
+          <li><a href="#act-2">Act 02 · AI agent widget</a><span>p. 02</span></li>
+          <li><a href="#act-3">Act 03 · Econera</a><span>p. 03</span></li>
+          <li><a href="#act-4">Act 04 · Bachelor thesis</a><span>p. 04</span></li>
+        </ol>
+        <p class="note" style="margin-top:34px">Tools on my desk: Figma, Claude, Claude Code, a lot of sticky notes.</p>
+      </div>
+      <p class="sticky-note">Bookworm by heart. Researcher by habit.</p>
+    </div>
+
+    <ul class="marks" id="marks">
+      <li>
+        <a class="bm green" id="act-1" href="meetings-analytics/" data-gate="Act 01 · Meetings-analytics tool">
+          <span class="paper" aria-hidden="true"></span>
+          <span class="hole" aria-hidden="true"></span>
+          <svg class="tassel" viewBox="0 0 80 130" fill="none" aria-hidden="true"><path d="M60 0 C 66 30, 40 52, 46 82" stroke="#161616" stroke-width="2.5" stroke-linecap="round"/><path d="M38 82 h16 l-2 8 h-12 z" fill="#161616"/><path d="M40 90 l-4 34 M43 90 l-2 36 M46 90 v37 M49 90 l2 36 M52 90 l4 34" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="txt">
+            <span class="act">Act 01</span>
+            <h3>Meetings-analytics tool</h3>
+            <span class="q">8x8 internship · B2B SaaS. A filtering redesign that took navigation success from 40% to 94%.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="bm blue" id="act-2" href="ai-agent/" data-gate="Act 02 · AI agent widget">
+          <span class="paper" aria-hidden="true"></span>
+          <span class="hole" aria-hidden="true"></span>
+          <svg class="tassel" viewBox="0 0 80 130" fill="none" aria-hidden="true"><path d="M60 0 C 66 30, 40 52, 46 82" stroke="#161616" stroke-width="2.5" stroke-linecap="round"/><path d="M38 82 h16 l-2 8 h-12 z" fill="#161616"/><path d="M40 90 l-4 34 M43 90 l-2 36 M46 90 v37 M49 90 l2 36 M52 90 l4 34" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="txt">
+            <span class="act">Act 02</span>
+            <h3>AI agent widget</h3>
+            <span class="q">8x8 internship · Conversational AI. 11 competing agents mapped, then a widget users can trust.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="bm orange" id="act-3" href="econera/" data-gate="Act 03 · Econera">
+          <span class="paper" aria-hidden="true"></span>
+          <span class="hole" aria-hidden="true"></span>
+          <svg class="tassel" viewBox="0 0 80 130" fill="none" aria-hidden="true"><path d="M60 0 C 66 30, 40 52, 46 82" stroke="#161616" stroke-width="2.5" stroke-linecap="round"/><path d="M38 82 h16 l-2 8 h-12 z" fill="#161616"/><path d="M40 90 l-4 34 M43 90 l-2 36 M46 90 v37 M49 90 l2 36 M52 90 l4 34" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="txt">
+            <span class="act">Act 03</span>
+            <h3>Econera</h3>
+            <span class="q">Code for Romania · Viitor Plus. A mobile app that keeps young people’s eco habits alive.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="bm pink" id="act-4" href="https://www.figma.com/design/JoFP1ODYn12XUFXwUIZXoA/Flows-Goodreads?node-id=0-1&t=FDP1C8nDRLyE0wOs-1" target="_blank" rel="noopener" data-gate="Act 04 · Goodreads app redesign">
+          <span class="paper" aria-hidden="true"></span>
+          <span class="hole" aria-hidden="true"></span>
+          <svg class="tassel" viewBox="0 0 80 130" fill="none" aria-hidden="true"><path d="M60 0 C 66 30, 40 52, 46 82" stroke="#161616" stroke-width="2.5" stroke-linecap="round"/><path d="M38 82 h16 l-2 8 h-12 z" fill="#161616"/><path d="M40 90 l-4 34 M43 90 l-2 36 M46 90 v37 M49 90 l2 36 M52 90 l4 34" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span class="txt">
+            <span class="act">Act 04</span>
+            <h3>Goodreads app redesign</h3>
+            <span class="q">Bachelor thesis · Mobile. A bookworm’s UX case study of the reading app, in Figma.</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="contact-inner">
+    <h2 id="contact-title">Let's write the <span>next chapter</span>.</h2>
+    <div class="pills">
+      <a class="pill" href="mailto:alexiaandreeacherciu@gmail.com">Email me <span aria-hidden="true">→</span></a>
+      <a class="pill" href="https://www.linkedin.com/in/alexia-andreea-c-827428310" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="fine"><span>© Alexia-Andreea Cherciu</span><a href="#top">Back to the cover ↑</a></div>
+</section>
 </main>
 
-<div class="wrap">
-  <footer>
-    <span>© Alexia-Andreea Cherciu</span>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-</div>
-
 <script>
+(() => {
   document.documentElement.classList.add('js');
-  const els = document.querySelectorAll('.reveal');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const story = document.querySelector('.story');
+  const book = document.getElementById('book');
+  const illo = document.getElementById('illo');
+  const intro = document.getElementById('intro');
+  const hint = document.getElementById('hint');
+  const lines = [...document.querySelectorAll('.quote .ln')];
+  const handles = [...document.querySelectorAll('.handle')];
+
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const lerp = (a, b, t) => a + (b - a) * t;
+
+  // start = where the cover sits on the illustration; end = centred and enlarged
+  const S = { x: 52.125, y: 52.9, r: -22, s: 1 };
+  const E = { x: 50, y: 50, r: 0, s: 1.42 };
+
+  function render() {
+    const rect = story.getBoundingClientRect();
+    const total = story.offsetHeight - innerHeight;
+    let p = clamp(-rect.top / total);
+    let a = ease(clamp(p / 0.28));            // lift & straighten
+    let f = ease(clamp((p - 0.30) / 0.30));   // flip
+    let s = clamp((p - 0.64) / 0.24);         // text selection
+    if (reduce) { const on = p > 0.35; a = f = on ? 1 : 0; s = on ? 1 : 0; }
+
+    const x = lerp(S.x, E.x, a), y = lerp(S.y, E.y, a);
+    const r = lerp(S.r, E.r, a), sc = lerp(S.s, E.s, a);
+    const lift = Math.sin(f * Math.PI) * 60;
+    book.style.left = x + '%';
+    book.style.top = y + '%';
+    book.style.transform = `translate(-50%,-50%) translateZ(${lift}px) rotate(${r}deg) scale(${sc}) rotateY(${f * 180}deg)`;
+    book.style.setProperty('--sh', a);
+
+    illo.style.opacity = 1 - a;
+    illo.style.transform = `translateY(${a * 40}px)`;
+    intro.style.opacity = 1 - clamp(a * 2);
+    hint.style.opacity = 1 - clamp(p * 8);
+
+    const n = lines.length;
+    lines.forEach((ln, i) => ln.style.setProperty('--k', clamp(s * n - i)));
+    handles[0].style.setProperty('--h', s > 0.02 ? 1 : 0);
+    handles[1].style.setProperty('--h', s > 0.98 ? 1 : 0);
+    book.classList.toggle('done', s > 0.98);
+  }
+  let queued = false;
+  const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; render(); }); } };
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+  render();
+
+  // bookmarks slide out of the book when they come into view
+  const marks = document.getElementById('marks');
   if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.12 });
-    els.forEach(el => io.observe(el));
-  } else { els.forEach(el => el.classList.add('in')); }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { marks.classList.add('in'); io.disconnect(); } }), { threshold: 0.2 });
+    io.observe(marks);
+  } else marks.classList.add('in');
+})();
 </script>
+<script src="assets/gate.js"></script>
+<script>window.Gate && Gate.wireLinks();</script>
 </body>
 </html>
